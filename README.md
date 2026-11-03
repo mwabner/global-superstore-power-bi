@@ -1,29 +1,73 @@
-# Global Superstore – Power-BI-Abschlussprojekt
+# Global Superstore mit Power BI
 
-**Status: in Bearbeitung · Privater Arbeitsstand**
+Analyse der Geschäftsentwicklung und Profitabilität historischer Handelsdaten von 2011 bis 2014. Das Abschlussprojekt entstand als Gruppenarbeit im Rahmen einer Fortbildung.
 
-Dieses Projekt soll Geschäftsdaten so aufbereiten, dass eine Geschäftsleitung Entwicklungen, Muster und Zusammenhänge erkennen und Entscheidungen ableiten kann.
+## Fragestellung
 
-## Geplanter Umfang
-- Datenqualität prüfen und Daten mit Power Query bereinigen
-- Ein nachvollziehbares Datenmodell aufbauen
-- Kennzahlen mit DAX definieren
-- Interaktive Berichtsseiten erstellen
-- Belegte Erkenntnisse und Handlungsempfehlungen formulieren
+Wie entwickeln sich Umsatz und Gewinn? Welche Produktbereiche und Rabattklassen fallen durch geringe Profitabilität auf? Ziel ist, konkrete Prüfaufträge für eine Geschäftsleitung abzuleiten.
 
-## Aktueller Stand
-Dieses Repository enthält zunächst Dokumentationsvorlagen. Daten, Power-BI-Bericht und Analyseergebnisse sind noch nicht hochgeladen oder geprüft. Die Punkte oben beschreiben den geplanten Umfang, keine abgeschlossenen Leistungen.
+## Umsetzung
 
-## Dokumentation
-- [Datenquelle und Import](data/README.md)
-- [Datenqualität](docs/datenqualitaet.md)
-- [Datenmodell](docs/datenmodell.md)
-- [Kennzahlen](docs/kennzahlen.md)
-- [Erkenntnisse und Grenzen](docs/erkenntnisse.md)
-- [Eigener Beitrag und Veröffentlichungsstand](docs/projektstatus.md)
+Das Projekt umfasst Datenaufbereitung mit Excel und Power Query, ein Sternschema mit zentraler Faktentabelle und Dimensionstabellen, eine DAX-Datumstabelle sowie Measures für Umsatz, Gewinn, Marge, Vorjahresvergleich und Verlustpositionen.
 
-## Dateien
-`assets/` für geprüfte Abbildungen, `powerbi/` für freigegebene Berichtsdateien.
+Drei Power-BI-Berichtsseiten behandeln Geschäftsentwicklung, Produktanalyse sowie Rabatte und Handlungsfelder. Eine Präsentation erläutert die Ergebnisse und ihre Grenzen.
 
-## Vor öffentlicher Präsentation
-Datenquelle, Nutzungsrechte, schulische Freigabe und persönlicher Beitrag werden dokumentiert. Eine PBIX-Datei kann importierte Daten enthalten. Aus diesem Repository folgt keine Lizenz für fremde Datensätze oder Unterrichtsmaterialien.
+## Ergebnisse aus der Excel-Quelle
+
+| Kennzahl | Ergebnis |
+|---|---:|
+| Verkaufspositionen | 51.290 |
+| Umsatz | 12.642.501,91 USD |
+| Gewinn laut Datensatz | 1.467.457,29 USD |
+| Gewinnmarge | 11,61 % |
+| Positionen mit negativem Gewinn | 12.544 beziehungsweise 24,46 % |
+| Summe negativer Gewinne als positiver Verlustbetrag | 920.646,16 USD |
+
+Positionen mit mehr als 30 % Rabatt bündeln 87,78 % des Verlustbetrags. Dies ist ein beobachteter Zusammenhang und kein Kausalnachweis. Der Verlustbetrag ist bereits im Gesamtgewinn verrechnet und stellt kein garantiert realisierbares Einsparpotenzial dar.
+
+Die Unterkategorie Tables erzielt in der Excel-Quelle einen Gewinn von −64.083,39 USD bei einer Marge von −8,46 %. Preise, Einkaufskosten und Rabattgestaltung sind deshalb sinnvolle Gegenstände weiterer Prüfungen.
+
+## Datenqualität und Grenzen
+
+Die zentrale Summenprüfung gegen die bereitgestellte Excel-Datei bestätigt die oben genannten Werte. Sie ersetzt keine Prüfung sämtlicher Beziehungen und Filter im Power-BI-Modell.
+
+Nach Angaben des Projektteams wurden die Zuordnungsabweichungen im weiteren Projektverlauf auf 60 verbleibende Verkaufspositionen reduziert. Diese Fälle beruhen auf Fehlern in den Ausgangsdaten und wurden bewusst beibehalten. Bei der Interpretation betroffener Detailauswertungen ist diese Datenbegrenzung zu berücksichtigen.
+
+Die hier bereitgestellte PBIX und die daraus exportierten Berichtsbilder zeigen einen älteren Stand mit mehr Abweichungen. Der aktuelle Stand mit 60 verbleibenden Positionen wurde vom Projektteam bestätigt, aber hier noch nicht anhand einer aktualisierten PBIX unabhängig geprüft.
+
+Auch die Quelle enthält mehrdeutige Schlüssel. Product ID zusammen mit Market ergibt nicht durchgehend einen eindeutigen Produktnamen. Order ID zusammen mit Market ergibt nicht durchgehend einen eindeutigen Kunden und ein eindeutiges Bestelldatum. Vor Beziehungen und Duplikatbereinigung muss die fachliche Bedeutung dieser Fälle geklärt werden. Unterschiedliche Bestellpositionen dürfen nicht pauschal entfernt werden.
+
+Die Retourentabelle enthält Kennzeichnungen, aber keine Beträge. Sie erlaubt keine unmittelbare Verrechnung separater Stornobuchungen. Ein belastbares Retourenkonzept bleibt zu dokumentieren.
+
+## Zusammenarbeit und persönlicher Beitrag
+
+Das Projekt entstand in einem vierköpfigen Team. Wir haben sämtliche Projektschritte gemeinsam umgesetzt. Ich war an der Datenaufbereitung, der Modellierung des Sternschemas, der Erstellung der DAX-Kennzahlen, der Gestaltung der Power-BI-Berichte sowie der Analyse, Dokumentation und Präsentation beteiligt. Die Ergebnisse sind gemeinsame Teamleistungen.
+
+## Datenquelle
+
+Global Superstore, bereitgestellt von shekpaul auf Kaggle:
+https://www.kaggle.com/datasets/shekpaul/global-superstore
+
+Die Rohdaten werden diesem Portfolioentwurf nicht beigefügt. Die Nutzungsbedingungen der Quelle sind vor einer Weiterveröffentlichung zu prüfen.
+
+## Einblicke in den Bericht
+
+Die folgenden Originalabbildungen stammen aus der Projektdokumentation. Sie zeigen den dokumentierten Projektstand mit den bekannten Modellgrenzen des bereitgestellten Dateistands.
+
+### Geschäftsentwicklung
+
+![Geschäftsentwicklung](images/geschaeftsentwicklung.png)
+
+### Produktanalyse
+
+![Produktanalyse](images/produktanalyse.png)
+
+Bei der Interpretation des Produktnamen-Rankings sind die dokumentierten Zuordnungsabweichungen zu berücksichtigen.
+
+### Rabatte und Handlungsfelder
+
+![Rabatte](images/rabatte.png)
+
+### Datenmodell
+
+![Datenmodell](images/datenmodell.png)

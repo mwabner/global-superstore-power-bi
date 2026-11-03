@@ -33,7 +33,7 @@ Die zentrale Summenprüfung gegen die bereitgestellte Excel-Datei bestätigt die
 
 Nach Angaben des Projektteams wurden die Zuordnungsabweichungen im weiteren Projektverlauf auf 60 verbleibende Verkaufspositionen reduziert. Diese Fälle beruhen auf Fehlern in den Ausgangsdaten und wurden bewusst beibehalten. Bei der Interpretation betroffener Detailauswertungen ist diese Datenbegrenzung zu berücksichtigen.
 
-Die hier bereitgestellte PBIX und die daraus exportierten Berichtsbilder zeigen einen älteren Stand mit mehr Abweichungen. Der aktuelle Stand mit 60 verbleibenden Positionen wurde vom Projektteam bestätigt, aber hier noch nicht anhand einer aktualisierten PBIX unabhängig geprüft.
+Das Projektteam hat die bereitgestellten Dateien als endgültigen Abgabestand bestätigt. Die Angabe von 60 verbleibenden Positionen stammt vom Projektteam. Der direkte technische Vergleich der bereitgestellten PBIX mit Excel ergab höhere Abweichungszahlen; die unterschiedlichen Zählweisen sind hier nicht abschließend abgeglichen.
 
 Auch die Quelle enthält mehrdeutige Schlüssel. Product ID zusammen mit Market ergibt nicht durchgehend einen eindeutigen Produktnamen. Order ID zusammen mit Market ergibt nicht durchgehend einen eindeutigen Kunden und ein eindeutiges Bestelldatum. Vor Beziehungen und Duplikatbereinigung muss die fachliche Bedeutung dieser Fälle geklärt werden. Unterschiedliche Bestellpositionen dürfen nicht pauschal entfernt werden.
 
@@ -71,3 +71,11 @@ Bei der Interpretation des Produktnamen-Rankings sind die dokumentierten Zuordnu
 ### Datenmodell
 
 ![Datenmodell](images/datenmodell.png)
+
+## Projektdateien zum Herunterladen
+
+- [Power-BI-Bericht (.pbix)](powerbi/Global-Superstore-final.pbix)
+- [Abschlusspräsentation (.pptx)](praesentation/Global-Superstore-final.pptx)
+- [Projektdokumentation (.docx)](dokumentation/Dokumentation.docx)
+
+Die Dateien wurden vom Projektteam als endgültiger Abgabestand bestätigt und unverändert übernommen.

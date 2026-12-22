@@ -1,5 +1,8 @@
 # Global Superstore mit Power BI
 
+> **English summary:** Team project (4 people) from my Power BI training: sales and profitability analysis of the Global Superstore dataset (2011–2014, 51,290 order lines) with Power Query, a star schema, DAX measures and three report pages. Key finding: order lines with more than 30 % discount account for 87.8 % of all losses. Data quality issues and limits are documented openly. Report, presentation and documentation are included.
+
+
 Analyse der Geschäftsentwicklung und Profitabilität historischer Handelsdaten von 2011 bis 2014. Das Abschlussprojekt entstand als Gruppenarbeit im Rahmen einer Fortbildung.
 
 ## Fragestellung
@@ -12,7 +15,7 @@ Das Projekt umfasst Datenaufbereitung mit Excel und Power Query, ein Sternschema
 
 Drei Power-BI-Berichtsseiten behandeln Geschäftsentwicklung, Produktanalyse sowie Rabatte und Handlungsfelder. Eine Präsentation erläutert die Ergebnisse und ihre Grenzen.
 
-## Ergebnisse aus der Excel-Quelle
+## Ergebnisse
 
 | Kennzahl | Ergebnis |
 |---|---:|
@@ -48,7 +51,7 @@ Das Projekt entstand in einem vierköpfigen Team. Wir haben sämtliche Projektsc
 Global Superstore, bereitgestellt von shekpaul auf Kaggle:
 https://www.kaggle.com/datasets/shekpaul/global-superstore
 
-Die Rohdaten werden diesem Portfolioentwurf nicht beigefügt. Die Nutzungsbedingungen der Quelle sind vor einer Weiterveröffentlichung zu prüfen.
+Die Excel-Rohdaten liegen nicht in diesem Repository; sie sind über den Link bei Kaggle abrufbar. Auf der Kaggle-Seite ist keine Lizenz angegeben – der Datensatz ist ein weit verbreiteter Übungsdatensatz. Der Power-BI-Bericht enthält die für die Auswertung importierten Daten.
 
 ## Einblicke in den Bericht
 

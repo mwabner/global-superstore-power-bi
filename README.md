@@ -52,6 +52,17 @@ Auch die Quelle enthält mehrdeutige Schlüssel. Product ID zusammen mit Market 
 
 Die Retourentabelle enthält Kennzeichnungen, aber keine Beträge. Sie erlaubt keine unmittelbare Verrechnung separater Stornobuchungen. Ein belastbares Retourenkonzept bleibt zu dokumentieren.
 
+## Was ich dabei gelernt habe
+
+Global Superstore war mein erstes vollständiges Power-BI-Projekt. Die größte Erkenntnis: Die meiste Arbeit steckt nicht im Bericht, sondern in den Daten davor.
+
+- **Daten erst verstehen, dann bereinigen.** Stornobuchungen standen als positive Beträge im Datensatz, und die Retourentabelle enthielt keine Beträge. Eine einfache Duplikatbereinigung hätte echte Bestellpositionen entfernen können. Solche Entscheidungen müssen begründet und dokumentiert werden.
+- **Schlüssel sind nicht automatisch eindeutig.** Produkt- und Bestellnummern waren nur zusammen mit dem Markt halbwegs eindeutig. Ein sauberes Sternschema setzt voraus, diese Fälle vorher zu klären.
+- **Zahlen gegen die Quelle prüfen.** Wir haben die Ergebnisse im Bericht mit der Excel-Quelle abgeglichen. Verbleibende Abweichungen haben wir offen benannt, statt sie zu verstecken.
+- **Zusammenhang ist nicht Ursache.** Dass hohe Rabatte fast 88 % der Verluste bündeln, ist ein Hinweis für weitere Prüfungen, kein Beweis.
+
+Beim nächsten Projekt würde ich die Datenqualität noch vor dem Modell vollständig in Power Query prüfen und dokumentieren.
+
 ## Zusammenarbeit und persönlicher Beitrag
 
 Das Projekt entstand in einem vierköpfigen Team. Wir haben sämtliche Projektschritte gemeinsam umgesetzt. Ich war an der Datenaufbereitung, der Modellierung des Sternschemas, der Erstellung der DAX-Kennzahlen, der Gestaltung der Power-BI-Berichte sowie der Analyse, Dokumentation und Präsentation beteiligt. Die Ergebnisse sind gemeinsame Teamleistungen.

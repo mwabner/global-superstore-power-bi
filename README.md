@@ -5,6 +5,16 @@
 
 Analyse der Geschäftsentwicklung und Profitabilität historischer Handelsdaten von 2011 bis 2014. Das Abschlussprojekt entstand als Gruppenarbeit im Rahmen einer Fortbildung.
 
+## Auf einen Blick
+
+| | |
+|---|---|
+| **Kontext** | Abschlussprojekt der Power-BI-Module meiner Weiterbildung „Microsoft Power BI & KI-Integrationsmanagement (IHK)“, Abgabestand 28.10.2026 |
+| **Team** | vier Personen, alle Schritte gemeinsam erarbeitet |
+| **Werkzeuge** | Microsoft Excel, Power Query, Power BI Desktop, DAX |
+| **Daten** | Global Superstore (Kaggle), 51.290 Bestellpositionen, 2011–2014 |
+| **Ergebnis** | drei Berichtsseiten, Präsentation, Projektdokumentation |
+
 ## Fragestellung
 
 Wie entwickeln sich Umsatz und Gewinn? Welche Produktbereiche und Rabattklassen fallen durch geringe Profitabilität auf? Ziel ist, konkrete Prüfaufträge für eine Geschäftsleitung abzuleiten.
@@ -75,6 +85,10 @@ Bei der Interpretation des Produktnamen-Rankings sind die dokumentierten Zuordnu
 
 ![Datenmodell](images/datenmodell.png)
 
+## Bericht öffnen
+
+Die `.pbix`-Datei lässt sich mit dem kostenlosen **Power BI Desktop** (Windows, Microsoft Store) öffnen. Auf dem Mac geht das nur über eine Windows-Umgebung; einen Eindruck geben die Abbildungen oben und die Präsentation.
+
 ## Projektdateien zum Herunterladen
 
 - [Power-BI-Bericht (.pbix)](powerbi/Global-Superstore-final.pbix)
@@ -82,3 +96,7 @@ Bei der Interpretation des Produktnamen-Rankings sind die dokumentierten Zuordnu
 - [Projektdokumentation (.docx)](dokumentation/Dokumentation.docx)
 
 Die Dateien wurden vom Projektteam als endgültiger Abgabestand bestätigt und unverändert übernommen.
+
+## Nutzung
+
+Dieses Repository zeigt eine Lern- und Teamarbeit. Die Rechte an Bericht, Präsentation und Dokumentation liegen beim Projektteam; die Inhalte dürfen zum Ansehen und Lernen genutzt werden. Die Daten unterliegen den Bedingungen der Kaggle-Quelle.
